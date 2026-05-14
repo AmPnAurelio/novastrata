@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaStrata Group</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    .hero-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .parallax-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2070&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+    }
+
+    .fade-up {
+      animation: fadeUp 1s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-zinc-900">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-white/80 border-b border-zinc-200">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+      <h1 class="text-2xl tracking-[0.3em] font-light">
+        NOVASTRATA
+      </h1>
+
+      <nav class="hidden md:flex gap-10 text-sm text-zinc-700">
+        <a href="#about" class="hover:text-black transition">Sobre</a>
+        <a href="#services" class="hover:text-black transition">Serviços</a>
+        <a href="#results" class="hover:text-black transition">Resultados</a>
+        <a href="#contact" class="hover:text-black transition">Contato</a>
+      </nav>
+
+      <button class="bg-black text-white px-6 py-3 rounded-full hover:scale-105 transition duration-300">
+        Fale Conosco
+      </button>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-bg min-h-screen flex items-center pt-32">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="max-w-4xl fade-up">
+
+        <p class="uppercase tracking-[0.4em] text-sm text-zinc-300 mb-6">
+          Excelência Corporativa
+        </p>
+
+        <h2 class="text-5xl md:text-7xl font-light leading-[1.05] text-white mb-8">
+          Estratégia.<br>
+          Crescimento.<br>
+          Autoridade.
+        </h2>
+
+        <p class="text-zinc-300 text-lg leading-relaxed max-w-2xl mb-10">
+          A NovaStrata desenvolve soluções empresariais premium para empresas que desejam crescer com posicionamento forte, inteligência estratégica e visão de longo prazo.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+
+          <button class="bg-white text-black px-8 py-4 rounded-full hover:scale-105 transition duration-300">
+            Solicitar Consultoria
+          </button>
+
+          <button class="border border-white text-white px-8 py-4 rounded-full hover:bg-white hover:text-black transition duration-300">
+            Conheça a Empresa
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-32 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
+
+      <div>
+
+        <p class="uppercase tracking-[0.3em] text-sm text-zinc-500 mb-6">
+          Quem Somos
+        </p>
+
+        <h3 class="text-4xl md:text-5xl font-light leading-tight mb-8">
+          Construindo empresas com visão de futuro.
+        </h3>
+
+        <p class="text-zinc-600 leading-relaxed mb-6 text-lg">
+          Atuamos no desenvolvimento estratégico de empresas modernas, conectando posicionamento de mercado, gestão corporativa e inteligência financeira.
+        </p>
+
+        <p class="text-zinc-600 leading-relaxed mb-10 text-lg">
+          Nossa missão é transformar empresas em marcas sólidas, respeitadas e preparadas para os desafios do novo cenário global.
+        </p>
+
+        <button class="bg-black text-white px-8 py-4 rounded-full hover:scale-105 transition duration-300">
+          Saiba Mais
+        </button>
+
+      </div>
+
+      <div>
+
+        <img
+          src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1974&auto=format&fit=crop"
+          class="rounded-[2rem] shadow-2xl w-full h-[700px] object-cover"
+        >
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-32 bg-zinc-100">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="mb-20 max-w-3xl">
+
+        <p class="uppercase tracking-[0.3em] text-sm text-zinc-500 mb-6">
+          Nossos Serviços
+        </p>
+
+        <h3 class="text-4xl md:text-5xl font-light leading-tight">
+          Soluções empresariais desenvolvidas para alta performance.
+        </h3>
+
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-white p-10 rounded-[2rem] border border-zinc-200 transition duration-500 card-hover">
+
+          <div class="w-16 h-16 rounded-2xl bg-black text-white flex items-center justify-center text-2xl mb-8">
+            01
+          </div>
+
+          <h4 class="text-2xl font-light mb-6">
+            Consultoria Estratégica
+          </h4>
+
+          <p class="text-zinc-600 leading-relaxed mb-8">
+            Soluções corporativas focadas em crescimento sustentável, posicionamento de mercado e eficiência operacional.
+          </p>
+
+          <button class="font-medium hover:translate-x-2 transition duration-300">
+            Saiba Mais →
+          </button>
+
+        </div>
+
+        <div class="bg-white p-10 rounded-[2rem] border border-zinc-200 transition duration-500 card-hover">
+
+          <div class="w-16 h-16 rounded-2xl bg-black text-white flex items-center justify-center text-2xl mb-8">
+            02
+          </div>
+
+          <h4 class="text-2xl font-light mb-6">
+            Gestão Patrimonial
+          </h4>
+
+          <p class="text-zinc-600 leading-relaxed mb-8">
+            Estruturação financeira e proteção patrimonial para empresas e investidores de alto padrão.
+          </p>
+
+          <button class="font-medium hover:translate-x-2 transition duration-300">
+            Saiba Mais →
+          </button>
+
+        </div>
+
+        <div class="bg-white p-10 rounded-[2rem] border border-zinc-200 transition duration-500 card-hover">
+
+          <div class="w-16 h-16 rounded-2xl bg-black text-white flex items-center justify-center text-2xl mb-8">
+            03
+          </div>
+
+          <h4 class="text-2xl font-light mb-6">
+            Expansão Empresarial
+          </h4>
+
+          <p class="text-zinc-600 leading-relaxed mb-8">
+            Planejamento de expansão nacional e internacional com inteligência de mercado.
+          </p>
+
+          <button class="font-medium hover:translate-x-2 transition duration-300">
+            Saiba Mais →
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PARALLAX -->
+  <section class="parallax-bg h-[700px] flex items-center justify-center text-center px-6">
+
+    <div class="max-w-4xl">
+
+      <p class="uppercase tracking-[0.4em] text-sm text-zinc-300 mb-8">
+        Visão Estratégica
+      </p>
+
+      <h3 class="text-4xl md:text-6xl font-light text-white leading-tight mb-10">
+        Empresas fortes não crescem por acaso.
+      </h3>
+
+      <p class="text-zinc-300 text-lg leading-relaxed">
+        Crescimento sustentável exige estratégia, posicionamento, disciplina operacional e visão de longo prazo.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" class="py-32 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+      <div class="border border-zinc-200 rounded-[2rem] p-12 hover:shadow-xl transition duration-500">
+        <h4 class="text-5xl font-light mb-4">+120</h4>
+        <p class="text-zinc-600 text-lg">Projetos concluídos</p>
+      </div>
+
+      <div class="border border-zinc-200 rounded-[2rem] p-12 hover:shadow-xl transition duration-500">
+        <h4 class="text-5xl font-light mb-4">15+</h4>
+        <p class="text-zinc-600 text-lg">Anos de experiência</p>
+      </div>
+
+      <div class="border border-zinc-200 rounded-[2rem] p-12 hover:shadow-xl transition duration-500">
+        <h4 class="text-5xl font-light mb-4">98%</h4>
+        <p class="text-zinc-600 text-lg">Clientes satisfeitos</p>
+      </div>
+
+      <div class="border border-zinc-200 rounded-[2rem] p-12 hover:shadow-xl transition duration-500">
+        <h4 class="text-5xl font-light mb-4">24/7</h4>
+        <p class="text-zinc-600 text-lg">Suporte estratégico</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="py-32 bg-black text-white text-center px-6">
+
+    <div class="max-w-5xl mx-auto">
+
+      <p class="uppercase tracking-[0.4em] text-sm text-zinc-400 mb-8">
+        Transformação Empresarial
+      </p>
+
+      <h3 class="text-4xl md:text-6xl font-light leading-tight mb-10">
+        Sua empresa pronta para o próximo nível.
+      </h3>
+
+      <p class="text-zinc-400 text-lg leading-relaxed max-w-3xl mx-auto mb-12">
+        Desenvolvemos soluções estratégicas para empresas que desejam autoridade, crescimento e posicionamento premium no mercado.
+      </p>
+
+      <button class="bg-white text-black px-10 py-5 rounded-full hover:scale-105 transition duration-300 text-lg">
+        Entrar em Contato
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-32 bg-zinc-100">
+
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
+
+      <div>
+
+        <p class="uppercase tracking-[0.4em] text-sm text-zinc-500 mb-6">
+          Contato
+        </p>
+
+        <h3 class="text-4xl md:text-5xl font-light leading-tight mb-8">
+          Vamos construir algo sólido juntos.
+        </h3>
+
+        <p class="text-zinc-600 text-lg leading-relaxed mb-10">
+          Entre em contato com nossa equipe para discutir soluções, estratégias e oportunidades para sua empresa.
+        </p>
+
+        <div class="space-y-6 text-zinc-700 text-lg">
+          <p>contato@novastrata.com</p>
+          <p>+55 (47) 99999-9999</p>
+          <p>São Paulo • Brasil</p>
+        </div>
+
+      </div>
+
+      <div class="bg-white p-10 rounded-[2rem] shadow-xl border border-zinc-200">
+
+        <div class="space-y-6">
+
+          <input
+            type="text"
+            placeholder="Seu nome"
+            class="w-full border border-zinc-300 rounded-2xl px-6 py-5 outline-none focus:border-black"
+          >
+
+          <input
+            type="email"
+            placeholder="Seu e-mail"
+            class="w-full border border-zinc-300 rounded-2xl px-6 py-5 outline-none focus:border-black"
+          >
+
+          <textarea
+            rows="6"
+            placeholder="Sua mensagem"
+            class="w-full border border-zinc-300 rounded-2xl px-6 py-5 outline-none focus:border-black"
+          ></textarea>
+
+          <button class="w-full bg-black text-white py-5 rounded-2xl hover:scale-[1.02] transition duration-300 text-lg">
+            Enviar Mensagem
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-white py-14 border-t border-zinc-800">
+
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+
+      <h4 class="text-2xl tracking-[0.3em] font-light">
+        NOVASTRATA
+      </h4>
+
+      <p class="text-zinc-500 text-sm text-center md:text-right">
+        © 2026 NovaStrata Group. Todos os direitos reservados.
+      </p>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
